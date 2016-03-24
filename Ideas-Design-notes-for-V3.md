@@ -14,12 +14,12 @@ Also since moving to GitHub from Google Code, I want to take the opportunity to 
 
 #Design
 
-This is very much work in progress but my thoughts thus far.
+This is very much work in progress but my thoughts thus far. Overriding theme is make things obvious. The API essentially should the following
 
-* The API essentially does the following
- * Provide a means of configuration - take the convention of configuration approach where possible to minimize what a developer needs to specify e.g. default port to 5667.
- * A NSCAClient. After all, we are talking to a server/daemon so there should be an obvious client.
- * A PassiveCheck. This is what we send so this is what it should be called. 
+* Provide sane means of configuration - take the convention of configuration approach where possible to minimize what a developer needs to specify e.g. default port to 5667. Also provide alternative means, e.g. a builder, a factory interface etc.
+* A NSCAClient. After all, this is about client/server request/reply interactions with the NSCA Server/Daemon so I expect a client to be there.
+* A PassiveCheck. This is what we send so this is what it should be called. 
+* Unchecked exceptions everywhere, but document what could be thrown.
 
 So putting this all together envisage following
 
